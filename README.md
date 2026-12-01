@@ -87,8 +87,4 @@ Each group must submit:
 </p>
 
 
----
 
-**Instructor:** Adnan Jelani  
-**Course:** Introduction to ICT – Lab 7  
-**Semester:** Fall 2025
