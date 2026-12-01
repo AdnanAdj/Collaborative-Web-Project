@@ -83,7 +83,7 @@ Each group must submit:
 
 <p align="center">
   <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="250px" alt="Coding GIF"/><br>
-  <b>Made with ❤️ for BSIT Students</b>
+  <b>Made with ❤️ for Students</b>
 </p>
 
 
